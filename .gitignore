@@ -3,3 +3,6 @@ venv/
 *.csv
 old/
 СБИС_Автоввод/
+__pycache__/
+.pyc
+chromedriver.exe
